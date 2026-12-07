@@ -4,7 +4,7 @@
 (function (g) {
   // ===== Set these after you publish the sharing page (see README → "Set up sharing") =====
   const CONFIG = {
-    pageUrl: '',   // e.g. 'https://your-username.github.io/trip-board-share/'
+    pageUrl: 'https://prabukarthik.github.io/share-page/',
     storeUrl: ''   // your Chrome Web Store listing, once it's live
   };
   // ======================================================================================
